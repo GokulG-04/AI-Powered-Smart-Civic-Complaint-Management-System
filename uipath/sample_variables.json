@@ -1,0 +1,15 @@
+{
+  "apiBaseUrl": "http://localhost:8000",
+  "triggerEndpoint": "/rpa/trigger",
+  "updateEndpoint": "/rpa/update",
+  "senderEmail": "civic.bot@gmail.com",
+  "senderName": "CivicBot RPA",
+  "excelLogPath": "C:\\CivicBot\\complaints_log.xlsx",
+  "priorityColors": {
+    "HIGH": "#e74c3c",
+    "MEDIUM": "#f39c12",
+    "LOW": "#27ae60"
+  },
+  "statusAfterProcessing": "In Progress",
+  "scheduleIntervalMinutes": 15
+}

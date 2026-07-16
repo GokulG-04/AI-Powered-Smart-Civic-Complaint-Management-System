@@ -1,0 +1,26 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# Uploads
+uploads/
+backend_error.log
+
+# OS
+.DS_Store
+Thumbs.db
